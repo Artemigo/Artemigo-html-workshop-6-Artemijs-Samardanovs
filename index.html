@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First HTML Page</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        h1 {
+            color:green
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 style="color: red;">Welcome to my Page</h1>
+
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Brand</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>    
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+                <p>My name is Artemijs, Welcome!</p>
+                <img src="profile.jpg" alt="Picture of Artemijs standing infront of hills" width="500" class="filter-image responsive-image">
+                <h2>My Hobbies</h2>
+                <ul>
+                    <li>Gaming</li>
+                    <li>Hiking</li>
+                    <li>Swimming</li>
+                </ul>
+                <h2>My Favorite Website</h2>
+                <a href="https://www.youtube.com">Tune IN!</a>
+        </section>
+
+        <section id="courses">
+            <h2>My Courses</h2>
+                        <table>
+                            <tr>
+                                <th>Course</th>
+                                <th>Status</th>
+                            </tr>
+                            <tr>
+                                <th>Web Development</th>
+                                <th>Ongoing</th>
+                            </tr>
+                            <tr>
+                                <th>ICT Infrastructure and Cloud Services</th>
+                                <th>Completed</th>
+                            </tr>
+                        </table>
+        </section>
+        
+
+    <section id="contact">
+        <h2>Contact Form</h2>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name"><br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"><br><br>
+                <input type="submit" value="submit">
+            </form>
+    </section>
+    <div class="content-box">
+        <h3>Sample Heading</h3>
+        <p>This is a sample paragraph inside div element.</p>
+    </div>
+    <button class="transition-button">Hover me</button>
+    <div class="animation-box"></div>
+    <ul class="pseudo-list">
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+        <li>Item 4</li>
+    </ul>
+    <blockquote class="quote">
+        This is a quote
+    </blockquote>
+
+    <div class="grid-container">
+        <div class="grid-item">1</div>
+        <div class="grid-item">2</div>
+        <div class="grid-item">3</div>
+        <div class="grid-item">4</div>
+        <div class="grid-item">5</div>
+        <div class="grid-item">6</div>
+
+    </div>
+
+    <div class="flex-container">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+
+    </div>
+
+    <div class="responsive-box">
+        Resize the window to see the effect!
+    </div>
+	
+	<div class="responsive-container">
+		<div class="column">Column 1</div>
+		<div class="column">Column 2</div>
+	</div>
+	
+	<div class="media-query-box">
+		Resize the window to see the effect!
+	</div>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 col-12">Column 1</div>
+            <div class="col-md-4 col-12">Column 2</div>
+            <div class="col-md-4 col-12">Column 3</div>
+        </div>
+    </div>
+
+    <button class="btn btn-primary">Primary</button>
+    <button class="btn btn-secondary">Secondary</button>
+    <button class="btn btn-success">Success</button>
+
+    <div class="card" style="width: 18rem;">
+        <img src="profile.jpg" class="card-img-top" alt="Picture of Artemijs standing in front of hills">
+        <div class="card-body">
+            <h5 class="card-title">Card Title</h5>
+            <p class="card-text">This is a simple card example using Bootstrap.</p>
+            <a href="#" class="btn btn-primary">Learn More</a>
+        </div>
+    </div>
+
+    <div class="alert alert-warning" role="alert">
+        This is a warning alert—check it out!
+    </div>
+	
+    </main>
+
+    <footer>
+        <p>Copyright 2026(c)</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+</body>
+</html>
